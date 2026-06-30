@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4d0367/WYG/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 絶
+  hash: sha256:d4b2e518ac3f615f09e021ecf99fb3ea3a471e6cd2537ed522192adf75411965
+metadata:
+  title: 疊山集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-12 00:39:11.148783'
+  source:
+    repository: kanripo
+    path: KR4d0367/KR4d0367_000.txt
+hash: sha256:1c852cb549ec4440a2abea20aa7c432884ad5ed824be8c9bec47f6947241414e
