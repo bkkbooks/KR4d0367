@@ -29,8 +29,6 @@ markers:
   - {type: line-break, offset: 30, content: '', id: KR4d0367_SBCK_017-1a03}
   - {type: variant, offset: 31, length: 23, content: 曰大上有立徳其次有立功其次有立言雖乆不廢若疊山, WYG: 註疏易説十三卦取象批㸃陸宣公奏議并文章軌範行于世文節}
   - {type: page-break, offset: 31, content: '', id: KR4d0367_WYG_005-7a, image: WYG1184/WYG1184-0905c.png}
-  - {type: substitution, offset: 36, original: 徳, replacement: 德, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4493}}
-  - {type: substitution, offset: 48, original: 乆, replacement: 久, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3214}}
   - {type: 'kr:newline', offset: 50, content: '
 
       ', id: KR4d0367_krp_017-bkkkrnewl4}
@@ -85,26 +83,21 @@ markers:
   - {type: variant, offset: 80, length: 0, content: '', WYG: 以忠孝植立綱常凢古今忠臣烈士義夫節婦有闗于世教者悉䝉旌褒况枋得為近代忠臣忠肝義膽與金石同堅高名峻節與文天祥相表裏著書立言皆足發明正學羽翼六經推其道足以隆治而善俗聞其風可以立懦而廉貪誠一代忠節之表表最著者如䝉准言乞勅禮部照例將已故謝枋得定謚褒贈仍行原籍有司創立祠宇歲時致祭如是非特慰忠義之䰟於九原㝠漠之中尤見聖朝旌忠顯良之盛典超越前古使海内之士得以瞻拜祠下景仰風節}
   - {type: page-break, offset: 80, content: '', id: KR4d0367_WYG_005-24a, image: WYG1184/WYG1184-0914a.png}
   - {type: variant, offset: 82, length: 24, content: 趯然思奮况弋邑又公之故鄕餘澤遺文流布未艾其漸漬感, WYG: 有所}
-  - {type: substitution, offset: 82, original: 趯, replacement: 躍, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3162}}
   - {type: 'kr:newline', offset: 90, content: '
 
       ', id: KR4d0367_krp_017-bkkkrnewl6}
   - {type: line-break, offset: 90, content: '', id: KR4d0367_SBCK_017-1a06}
-  - {type: substitution, offset: 93, original: 鄕, replacement: 鄉, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3390}}
   - {type: variant, offset: 96, length: 1, content: 遺, SBCK: 􅔪}
   - {type: variant, offset: 107, length: 53, content: 將不益深矣乎賢幸承乏玆土涖政之初瞻拜公祠心竊慕焉旣而閱故籍得公遺集而諷誦之又竊慕焉欲廣布於人人使因公之文以, WYG: 勸}
   - {type: 'kr:newline', offset: 110, content: '
 
       ', id: KR4d0367_krp_017-bkkkrnewl7}
   - {type: line-break, offset: 110, content: '', id: KR4d0367_SBCK_017-1a07}
-  - {type: substitution, offset: 117, original: 玆, replacement: 茲, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3153}}
   - {type: variant, offset: 118, length: 1, content: 土, SBCK: 􅁟}
   - {type: 'kr:newline', offset: 130, content: '
 
       ', id: KR4d0367_krp_017-bkkkrnewl8}
   - {type: line-break, offset: 130, content: '', id: KR4d0367_SBCK_017-1a08}
-  - {type: substitution, offset: 131, original: 旣, replacement: 既, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3216}}
-  - {type: substitution, offset: 133, original: 閱, replacement: 閲, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4561}}
   - {type: variant, offset: 138, length: 1, content: 遺, SBCK: 􅔪}
   - {type: 'kr:newline', offset: 150, content: '
 
@@ -112,7 +105,6 @@ markers:
   - {type: line-break, offset: 150, content: '', id: KR4d0367_SBCK_017-1a09}
   - {type: variant, offset: 163, length: 1, content: 徳, WYG: 於世教豈不有補哉臣與枋得生同鄉邑每厪景慕今幸職居言路不容緘黙干冐天威無任戰慄屏營之至讀叠山北行詩䟦李養吾此詩與西山易水之歌當並行余無暇詳焉爾矣顧公闔門死節皆甚偉公絶口不一言余不表而出之何以示天下與來世公季弟君澤㳺太學早有聲詩文推本色彗星應詔書尤絶出九江潰後恵余書曰署為立禮生宋仁悲哉其為志也公内儒家女諸父嘗甲第登朝若夫慷慨就}
   - {type: page-break, offset: 163, content: '', id: KR4d0367_WYG_005-24b, image: WYG1184/WYG1184-0914b.png}
-  - {type: substitution, offset: 163, original: 徳, replacement: 德, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4493}}
   - {type: variant, offset: 165, length: 6, content: 爰購舊刻猶獲, WYG: 則甲科者視之劣矣澤因伯氏過康廬與謝章謀和議落人疑忌中械繫良久明朝事將决一夕暴卒二子從母逰金陵聞洶洶}
   - {type: 'kr:newline', offset: 170, content: '
 
@@ -120,9 +112,6 @@ markers:
   - {type: line-break, offset: 170, content: '', id: KR4d0367_SBCK_017-1a10}
   - {type: variant, offset: 170, length: 1, content: 獲, SBCK: 􅀗}
   - {type: variant, offset: 172, length: 23, content: 存者盖昔之里彦潭石黄公溥雅重公誼編輯梓行而藏諸, WYG: 異殷勤撫二子不忍釋子既熟寐解衣帶自經}
-  - {type: substitution, offset: 174, original: 盖, replacement: 蓋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1129}}
-  - {type: substitution, offset: 178, original: 彦, replacement: 彥, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4492}}
-  - {type: substitution, offset: 181, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4545}}
   - {type: variant, offset: 183, length: 1, content: 溥, SBCK: 􅄎}
   - {type: variant, offset: 187, length: 1, content: 誼, SBCK: 􅁩}
   - {type: 'kr:newline', offset: 190, content: '
@@ -134,7 +123,6 @@ markers:
       ', id: KR4d0367_krp_017-bkkkrnewl12}
   - {type: line-break, offset: 190, content: '', id: KR4d0367_SBCK_017-1b01}
   - {type: variant, offset: 196, length: 20, content: 家顧年乆板多殘毁磨滅弗可記識遂㑹縣博士凃, WYG: 長弟}
-  - {type: substitution, offset: 199, original: 乆, replacement: 久, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3214}}
   - {type: 'kr:newline', offset: 210, content: '
 
       ', id: KR4d0367_krp_017-bkkkrnewl13}
@@ -145,12 +133,9 @@ markers:
 
       ', id: KR4d0367_krp_017-bkkkrnewl14}
   - {type: line-break, offset: 230, content: '', id: KR4d0367_SBCK_017-1b03}
-  - {type: substitution, offset: 231, original: 飜, replacement: 翻, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1555}}
   - {type: variant, offset: 239, length: 8, content: 存遺集而世守者鄕, WYG: ''}
   - {type: variant, offset: 240, length: 1, content: 遺, SBCK: 􅔪}
-  - {type: substitution, offset: 246, original: 鄕, replacement: 鄉, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3390}}
   - {type: variant, offset: 248, length: 29, content: 景徳之誠也校刻而傳之咸俾因文以淑行者有司任風教之責也賢不敏, WYG: 心}
-  - {type: substitution, offset: 249, original: 徳, replacement: 德, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4493}}
   - {type: 'kr:newline', offset: 250, content: '
 
       ', id: KR4d0367_krp_017-bkkkrnewl15}
@@ -168,24 +153,18 @@ markers:
 
       ', id: KR4d0367_krp_017-bkkkrnewl17}
   - {type: line-break, offset: 290, content: '', id: KR4d0367_SBCK_017-1b06}
-  - {type: substitution, offset: 290, original: 鄕, replacement: 鄉, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3390}}
-  - {type: substitution, offset: 293, original: 徳, replacement: 德, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4493}}
   - {type: variant, offset: 295, length: 1, content: 誠, WYG: 以其言是則有未易解者余}
   - {type: variant, offset: 297, length: 14, content: 衰故相與翼勵表章之振起乎鄕邑, WYG: 敢没其實併附見}
-  - {type: substitution, offset: 309, original: 鄕, replacement: 鄉, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3390}}
   - {type: 'kr:newline', offset: 310, content: '
 
       ', id: KR4d0367_krp_017-bkkkrnewl18}
   - {type: line-break, offset: 310, content: '', id: KR4d0367_SBCK_017-1b07}
   - {type: variant, offset: 312, length: 69, content: 用光于前休於戲苟使興起之善非止於一鄕一邑達之天下皆若而人䖏則孝友成俗岀則忠盡事君平居則犯顔敢諌脫遇危難則伏節而死義不徒怙勢衒文殉名滅性則玆, WYG: 俟知者詳焉叠山}
-  - {type: substitution, offset: 329, original: 鄕, replacement: 鄉, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3390}}
   - {type: 'kr:newline', offset: 330, content: '
 
       ', id: KR4d0367_krp_017-bkkkrnewl19}
   - {type: line-break, offset: 330, content: '', id: KR4d0367_SBCK_017-1b08}
   - {type: variant, offset: 337, length: 1, content: 若, SBCK: 􅀂}
-  - {type: substitution, offset: 340, original: 䖏, replacement: 處, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3641}}
-  - {type: substitution, offset: 346, original: 岀, replacement: 出, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3195}}
   - {type: 'kr:newline', offset: 350, content: '
 
       ', id: KR4d0367_krp_017-bkkkrnewl20}
@@ -194,7 +173,6 @@ markers:
 
       ', id: KR4d0367_krp_017-bkkkrnewl21}
   - {type: line-break, offset: 370, content: '', id: KR4d0367_SBCK_017-1b10}
-  - {type: substitution, offset: 380, original: 玆, replacement: 茲, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3153}}
   - {type: variant, offset: 382, length: 29, content: 也庶幾其不朽也夫嘉靖丁酉歲秋七月旣望後學古姚黄齊賢汝思拜書, WYG: 巻五}
   - {type: 'kr:newline', offset: 390, content: '
 
@@ -204,8 +182,6 @@ markers:
 
       ', id: KR4d0367_krp_017-bkkkrnewl23}
   - {type: line-break, offset: 390, content: '', id: KR4d0367_SBCK_017-2a01}
-  - {type: substitution, offset: 398, original: 旣, replacement: 既, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3216}}
-  - {type: substitution, offset: 404, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4545}}
   - {type: 'kr:newline', offset: 410, content: '
 
       ', id: KR4d0367_krp_017-bkkkrnewl24}
@@ -218,4 +194,4 @@ markers:
 
       ', id: KR4d0367_krp_017-bkkkrnewl26}
   back: []
-hash: sha256:756c1f93ebad42a3ddfd328c3413682714e9a4d9b053f0c5f1e328a397fa6af4
+hash: sha256:5166299fb6b8112091ceb0322ee25bc1027d1401a6b1ec6e705e3118f1273fce
