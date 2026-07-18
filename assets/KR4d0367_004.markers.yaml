@@ -1816,6 +1816,7 @@ markers:
   - {type: indent, offset: 5080, content: 　　, id: KR4d0367_krp_004-bkkind4}
   - {type: variant, offset: 5080, length: 243, content: 與楊石溪書名以成字習之石溪號也白石人枋得雲卧空山猶有雪夜思袁安者高誼今所無也執事共學寧幾時問遺數至㒒亦可以愧矣施者猶未厭君子固過於厚乎宋朝盛時文章家非一人歐蘇起􅜯方僻壤以古道自任發為詞華經天緯地天下學士皆知所宗隱然挈宋治於兩漢之上七十年来文體卑陋極矣天運循環必有作者是不難亦為之而巳矣枋得頗有興起斯文之意倡而無和言而莫聽近來始得張伯大與習之兄弟能卓然自立不從俗浮沉豈特時文當為天下雄今之同志即後之同傳枋得深有望焉惜乎相聚之日淺所願切磋講究者十未二三私懷如有欠執事乃以為徳何邪疊山集卷之四, WYG: ''}
   - {type: punctuation, offset: 5085, content: (, id: KR4d0367_krp_004-bkkpn1}
+  - {type: voice, offset: 5085, length: 13, name: note, id: n1}
   - {type: punctuation, offset: 5092, content: /, id: KR4d0367_krp_004-bkkpn2}
   - {type: punctuation, offset: 5098, content: ), id: KR4d0367_krp_004-bkkpn3}
   - {type: 'kr:newline', offset: 5098, content: '
@@ -1881,4 +1882,4 @@ markers:
 
       ', id: KR4d0367_krp_004-bkkkrnewl301}
   back: []
-hash: sha256:775038d12ba17b62454bf4fad517fcb66a0e4c1eb15bf1d6fcd8be8a84b05509
+hash: sha256:b76256292d5fabdb6c88fee566fb5899be703350670caa72efbb38abb9533594

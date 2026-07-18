@@ -753,6 +753,7 @@ markers:
   - {type: indent, offset: 1511, content: 　　, id: KR4d0367_krp_011-bkkind19}
   - {type: variant, offset: 1516, length: 7, content: 啓納成迎人出贅, WYG: 啟}
   - {type: punctuation, offset: 1517, content: (, id: KR4d0367_krp_011-bkkpn1}
+  - {type: voice, offset: 1517, length: 6, name: note, id: n1}
   - {type: punctuation, offset: 1523, content: ), id: KR4d0367_krp_011-bkkpn2}
   - {type: 'kr:newline', offset: 1523, content: '
 
@@ -888,6 +889,7 @@ markers:
   - {type: line-break, offset: 1779, content: '', id: KR4d0367_SBCK_011-6b10}
   - {type: indent, offset: 1779, content: 　　, id: KR4d0367_krp_011-bkkind23}
   - {type: punctuation, offset: 1781, content: (, id: KR4d0367_krp_011-bkkpn3}
+  - {type: voice, offset: 1781, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 1783, content: ), id: KR4d0367_krp_011-bkkpn4}
   - {type: 'kr:newline', offset: 1783, content: '
 
@@ -932,4 +934,4 @@ markers:
 
       ', id: KR4d0367_krp_011-bkkkrnewl137}
   back: []
-hash: sha256:65f4f2a245534549e06f2492d646960f07d5074d503bb040210614e408fba7c4
+hash: sha256:7e98edd2437ba0504ec874efe62e1f0366cad351f3fbf6ae1364c74fb2360925
